@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; rendez-vous | EXIPEB</title>
+  <meta name="description" content="Contactez EXIPEB à Jette (Bruxelles) pour planifier votre certificat PEB ou expertise immobilière. Téléphone, email et formulaire de prise de rendez-vous." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html"><img src="images/logo-exipeb.jpg" alt="EXIPEB - Certificat PEB et services immobiliers" /></a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="tarifs.html">Tarifs</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a class="btn btn-primary" href="contact.html#contact-form">Prendre rendez-vous</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container" style="grid-template-columns: 1fr;">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h1>Planifions ensemble votre rendez-vous</h1>
+          <p>Une question, un devis, une expertise à planifier ? Appelez-nous, écrivez-nous ou remplissez le formulaire ci-dessous &mdash; nous revenons vers vous rapidement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <h2>Nos coordonnées</h2>
+          <ul>
+            <li>
+              <span class="icon">&#128205;</span>
+              <span>Avenue De Laeken 35<br />1090 Jette, Belgique</span>
+            </li>
+            <li>
+              <span class="icon">&#128222;</span>
+              <a href="tel:+32486060351">+32 486 060 351</a>
+            </li>
+            <li>
+              <span class="icon">&#9993;&#65039;</span>
+              <a href="mailto:info@exipeb.be">info@exipeb.be</a>
+            </li>
+            <li>
+              <span class="icon">&#128202;</span>
+              <span>TVA : BE0644.561.634<br />IBAN : BE74 3631 5549 7407</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-form">
+          <h2>Demande de rendez-vous</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nom et prénom *</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Téléphone *</label>
+                <input type="tel" id="phone" name="phone" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="service">Service souhaité *</label>
+              <select id="service" name="service" required>
+                <option value="">Sélectionnez un service</option>
+                <option value="Certificat PEB">Certificat PEB</option>
+                <option value="Contrôle électrique">Contrôle électrique</option>
+                <option value="Contrôle amiante">Contrôle amiante</option>
+                <option value="Contrôle gaz">Contrôle gaz</option>
+                <option value="Stabilité balcons et garde-corps">Stabilité balcons et garde-corps</option>
+                <option value="Plans électrique et 2D">Plans électrique et 2D</option>
+                <option value="Autre">Autre / je ne sais pas</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Décrivez votre besoin, l'adresse du bien, vos disponibilités..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Envoyer la demande</button>
+            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>EXIPEB</h3>
+          <p>Certificat PEB et services immobiliers sur Bruxelles. Avenue De Laeken 35, 1090 Jette, Belgique.</p>
+        </div>
+        <div>
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="tarifs.html">Tarifs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="tel:+32486060351">+32 486 060 351</a></li>
+            <li><a href="mailto:info@exipeb.be">info@exipeb.be</a></li>
+            <li>TVA : BE0644.561.634</li>
+            <li>IBAN : BE74 3631 5549 7407</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> EXIPEB &mdash; Tous droits réservés</span>
+        <span>Avenue De Laeken 35, 1090 Jette, Belgique</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

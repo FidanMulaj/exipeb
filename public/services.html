@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nos services | EXIPEB</title>
+  <meta name="description" content="Découvrez les expertises proposées par EXIPEB : certificat PEB, contrôle électrique, contrôle amiante, contrôle gaz, stabilité de balcons et plans électriques." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html"><img src="images/logo-exipeb.jpg" alt="EXIPEB - Certificat PEB et services immobiliers" /></a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+          <li><a href="tarifs.html">Tarifs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="btn btn-primary" href="contact.html#contact-form">Prendre rendez-vous</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container" style="grid-template-columns: 1fr;">
+        <div>
+          <span class="eyebrow">Nos expertises</span>
+          <h1>Des expertises immobilières complètes, par des professionnels agréés</h1>
+          <p>Que vous soyez propriétaire, vendeur, bailleur ou syndic, EXIPEB réalise les contrôles et certificats requis par la réglementation bruxelloise, avec un rapport clair et exploitable rapidement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon">&#127968;</div>
+            <h3>Certificat PEB</h3>
+            <p>Le certificat PEB est une carte d'identité de la performance énergétique du bâtiment (PEB). Il est obligatoire lors de la vente ou de la mise en location d'un bien à Bruxelles, et indique sa consommation énergétique ainsi que des pistes d'amélioration.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">&#9889;</div>
+            <h3>Contrôle électrique</h3>
+            <p>L'installation électrique doit faire l'objet d'un contrôle périodique tous les 25 ans (et à chaque changement de propriétaire pour une installation non conforme). Notre contrôle vérifie la conformité de votre installation aux normes en vigueur.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">&#129516;</div>
+            <h3>Contrôle amiante</h3>
+            <p>L'expert réalise un inventaire d'amiante en effectuant une inspection non destructive du bien, afin d'identifier la présence éventuelle de matériaux contenant de l'amiante et d'évaluer les risques associés.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">&#128293;</div>
+            <h3>Contrôle gaz</h3>
+            <p>Le contrôle gaz est exigé avant toute ouverture d'un compteur de gaz. Il permet de vérifier que l'installation intérieure est sûre et conforme avant la mise en service par le gestionnaire de réseau.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">&#127959;&#65039;</div>
+            <h3>Stabilité balcons et garde-corps</h3>
+            <p>Ce contrôle a pour but de garantir la stabilité des balcons et garde-corps se trouvant au niveau d'un balcon ou sur une terrasse, afin de prévenir tout risque pour les occupants et les tiers.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">&#128221;</div>
+            <h3>Plans électrique et 2D</h3>
+            <p>Les schémas électriques sont cruciaux et malheureusement souvent manquants dans le cadre d'une expertise électrique. Nous établissons des plans clairs et à jour de votre installation et de votre bien.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container">
+        <h2>Une question sur l'une de nos expertises ?</h2>
+        <p>Contactez-nous : nous vous orientons vers le contrôle adapté à votre situation et planifions votre visite rapidement.</p>
+        <a class="btn btn-primary" href="contact.html#contact-form">Prendre rendez-vous</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>EXIPEB</h3>
+          <p>Certificat PEB et services immobiliers sur Bruxelles. Avenue De Laeken 35, 1090 Jette, Belgique.</p>
+        </div>
+        <div>
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="tarifs.html">Tarifs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="tel:+32486060351">+32 486 060 351</a></li>
+            <li><a href="mailto:info@exipeb.be">info@exipeb.be</a></li>
+            <li>TVA : BE0644.561.634</li>
+            <li>IBAN : BE74 3631 5549 7407</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> EXIPEB &mdash; Tous droits réservés</span>
+        <span>Avenue De Laeken 35, 1090 Jette, Belgique</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
